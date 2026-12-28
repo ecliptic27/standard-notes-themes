@@ -1,0 +1,18 @@
+{
+  "identifier": "custom.theme.cb7424bc75c28dd0b70edc4f",
+  "name": "Munich in December",
+  "version": "0.1.0",
+  "description": "Munich in December theme for Standard Notes",
+  "content_type": "SN|Theme",
+  "area": "themes",
+  "main": "theme.css",
+  "dock_icon": {
+    "type": "circle",
+    "background_color": "#c49b72",
+    "foreground_color": "#000000",
+    "border_color": "#424b53"
+  },
+  "url": "https://ecliptic27.github.io/standard-notes-themes/munich-in-december/theme.css",
+  "latest_url": "https://ecliptic27.github.io/standard-notes-themes/munich-in-december/ext.json",
+  "download_url": "https://ecliptic27.github.io/standard-notes-themes/munich-in-december/theme.zip"
+}
